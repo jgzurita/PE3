@@ -1,0 +1,6 @@
+@PE3_HostAddress = http://localhost:5226
+
+GET {{PE3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
